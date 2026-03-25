@@ -1,0 +1,26 @@
+Application ID
+1135079503882887280
+
+Public Key
+b7d4569a9dae41353ceb8d58fcc082a92cc375bad8b2d10563450757d3e33220
+
+TOKEN
+MTEzNTA3OTUwMzg4Mjg4NzI4MA.GTHnXe.pjmO58e6srqtNV6GClpYVVcSAkTa0kcTiwQdJ4
+
+SERVER ID
+1134465999928823925
+
+CHANNEL ID
+1135126408243458098
+
+https://discord.com/api/oauth2/authorize?client_id=1135079503882887280&permissions=534723951680&scope=bot
+
+----------------
+npm install discord.js@13.0.0
+npm install discord.js axios dotenv
+
+
+npm install discord-api-types @discordjs/rest chalk@4.1.2
+
+node deploy-commands.js
+

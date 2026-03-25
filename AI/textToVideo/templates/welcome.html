@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Speech to text test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="https://bootswatch.com/4/cerulean/bootstrap.min.css">
+
+</head>
+
+<body style="padding:50px;">
+    <div id="content">
+        <form id="form" enctype="multipart/form-data">
+            <div id="textSeq">
+                <h1>Enter text to Generate Video</h1>
+                <textarea rows="10" cols="100" id="usrTxt"></textarea>
+            </div>
+            <div id="optionSeq">
+                <input type="radio" id="voiceid">
+                <label for="voiceid">Only Audio</label>
+                <input type="radio" id="videoid">
+                <label for="videoid">Video</label>
+            </div>
+            <div id="fileuploadSeq">
+                <p>Upload Image files:</p>
+                <input type="file" id="fileInput" multiple />
+            </div>
+            <div id="buttons"><button id="recordButton">Submit</button></div>
+            <div id="output"></div>
+        </form>
+
+    </div>
+
+    <script src="/static/helper.js"></script>
+</body>
+
+</html>

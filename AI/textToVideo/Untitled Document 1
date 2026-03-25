@@ -1,0 +1,57 @@
+https://ecoagi.ai/topics/AIGC/elevenlabs-api
+https://github.com/elevenlabs/elevenlabs-python/blob/main/API.md
+https://github.com/elevenlabs/elevenlabs-python/tree/main/elevenlabs/api
+https://docs.elevenlabs.io/api-reference/text-to-speech
+https://transloadit.com/docs/sdks/python-sdk/
+https://transloadit.com/docs/
+https://transloadit.com/docs/api/
+
+
+UntitledDocument@12345
+
+----------------
+https://shotstack.io/product/sdk/python/
+https://github.com/shotstack/python-demos
+https://shotstack.io/docs/guide/api-reference
+
+-------------------------------
+
+https://dev.to/shotstack/how-to-turn-images-into-slideshow-videos-using-python-2mhc
+https://github.com/shotstack/python-demos/blob/main/examples/status.py
+https://github.com/shotstack/python-demos
+https://codeburst.io/create-videos-with-code-3ebae1f0e220
+---------------------
+curl --request POST 'https://api.shotstack.io/v1/templates/render' \
+--header 'content-type: application/json' \
+--header 'x-api-key: U5mWiCaPFQ1QmfJED0ebx6PFOAIhwKgl1VkXupyo' \
+--data-raw '{
+  "id": "6756d392-8261-4659-8980-09aa6e68dbd7",
+  "merge": [
+    {
+      "find": "NAME",
+      "replace": "World"
+    }
+  ]
+}'
+{"success":true,"message":"Created","response":{"message":"Render Successfully Queued","id":"65fe9900-af46-48cc-af23-80f53c11cc57"}}ashif@ashif-shadab:~/Data/Dev/Workspace/Self/tespoc$ ^C
+
+
+https://api.turbineproject.in/welcome
+
+
+Talibshadab@12345
+
+
+AKIAY3ZQSXIAP6AH7APP
+
+
+3o7VhpFCtU/vIhvu/Go2l63q02lpxtvn05KPe6sB
+
+
+filename = os.path.join(
+        output_folder, secure_filename(uuid.uuid4().hex+".mp3"))
+        
+        
+https://cdndocument.ezmall.com/textoimage/home/ashif/Data/Dev/Repository/AI/textToVideo/output/0/txtvideo/72708192944b4a659c6b27ee4d12d724.mp3
+
+/home/ashif/Data/Dev/Repository/AI/textToVideo/output/

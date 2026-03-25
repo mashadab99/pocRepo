@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gooey.AI Lipsync Maker</title>
+</head>
+<body>
+  <h1>Gooey.AI Lipsync Maker</h1>
+  <form id="uploadForm">
+
+    <label for="text">Text:</label>
+    <textarea name="text" id="text" required></textarea><br><br>
+    
+    <button type="submit">Generate Lipsync</button>
+  </form>
+
+  <a id="downloadLink" style="display: none;"></a>
+
+  <script>
+    document.getElementById('uploadForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      const form = event.target;
+      const formData = new FormData(form);
+
+      const response = await fetch('/process', {
+        method: 'POST',
+        body: formData,
+      });
+
+      if (response.ok) {
+        const result = await response.json();
+        const downloadLink = document.getElementById('downloadLink');
+        downloadLink.href = result.downloadUrl;
+        downloadLink.download = 'lipsync.mp4';
+        downloadLink.click();
+      } else {
+        console.error('Error generating lipsync');
+      }
+    });
+  </script>
+</body>
+</html>
